@@ -1,0 +1,78 @@
+# TaskWing data directories
+.taskwing/
+.taskwing-bak/
+.tasks/
+
+# TaskWing binary
+taskwing
+
+# Go binaries and artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+dist/
+
+# Test artifacts and coverage reports
+test-results/
+./test-results/
+coverage.out
+coverage.html
+coverage-summary.txt
+integration-tests.log
+
+# Environment and local config
+.env
+.env.local
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Development tools
+.cursor/
+.cursorrules
+.claude/
+.codex/
+.opencode/
+.gemini/
+
+# Test files and temporary test data
+test_*.py
+*_test_*
+*_test.go.tmp
+test_data/
+testdata/tmp/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+
+.cache
+
+# Internal documentation (not for public)
+# docs/internal/
+tw
+
+# Generated bundle files (stale after changes)
+repomix-output.md
+bin/
