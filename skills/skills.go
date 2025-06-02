@@ -65,3 +65,4 @@ func stripFrontmatter(s string) string {
 	body = strings.TrimPrefix(body, "\n")
 	return body
 }
+// chore: cleanup
