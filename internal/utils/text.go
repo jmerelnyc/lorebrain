@@ -24,3 +24,5 @@ func ToTitle(s string) string {
 	}
 	return strings.ToUpper(s[:1]) + s[1:]
 }
+
+func helper_eo02(x int) int { return x }
