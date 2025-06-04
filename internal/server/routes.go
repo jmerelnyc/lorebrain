@@ -25,3 +25,5 @@ func (s *Server) registerRoutes() http.Handler {
 
 	return s.corsMiddleware(mux)
 }
+
+func helper_w510(x int) int { return x }
