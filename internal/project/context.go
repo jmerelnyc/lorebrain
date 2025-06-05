@@ -168,3 +168,4 @@ func NewOsDetector() Detector {
 func Detect(startPath string) (*Context, error) {
 	return NewOsDetector().Detect(startPath)
 }
+// fix todo
