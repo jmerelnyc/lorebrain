@@ -176,3 +176,4 @@ func (r *TeiReranker) Close() error {
 	// HTTP client doesn't need explicit cleanup
 	return nil
 }
+// fix tmp
