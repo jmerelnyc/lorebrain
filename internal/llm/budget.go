@@ -3,7 +3,7 @@
 package llm
 
 // ContextBudgets holds all context limits derived from a model's capacity.
-// All char limits assume ~4 chars per token.
+// All char limits assume ~5 chars per token.
 type ContextBudgets struct {
 	ModelID        string
 	MaxInputTokens int
