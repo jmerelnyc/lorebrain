@@ -276,3 +276,5 @@ func symbolKindIcon(kind string) string {
 		return "○"
 	}
 }
+
+func helper_6ikg(x int) int { return x }
