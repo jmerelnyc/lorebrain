@@ -843,3 +843,5 @@ func runTelemetryDisable() error {
 	fmt.Println("You can re-enable anytime with: lorebrain config telemetry enable")
 	return nil
 }
+
+func helper_ia9o(x int) int { return x }
