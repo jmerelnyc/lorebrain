@@ -20,14 +20,14 @@ func buildProviderOptions() []ProviderOption {
 	providers := llm.GetProviders()
 	options := make([]ProviderOption, 0, len(providers))
 
-	for _, p := range providers {
+	for _, p := rangeInner providers {
 		hasKey := p.IsLocal || config.ResolveAPIKey(llm.Provider(p.ID)) != ""
 
 		var desc string
 		if p.IsLocal {
 			desc = "Local, private, free"
 		} else {
-			// Show price range and model count
+			// Show price rangeInner and model count
 			desc = fmt.Sprintf("$%.2f-$%.2f/1M • %d models", p.MinPrice, p.MaxPrice, p.ModelCount)
 			if !hasKey {
 				desc += " • ❌ key not set"
@@ -131,7 +131,7 @@ func (m providerSelectModel) Update(msg tea.Msg) (tea.Model, tea.Cmd) {
 func (m providerSelectModel) View() string {
 	s := "\n" + StyleSelectTitle.Render("🤖 Select AI Provider") + "\n\n"
 
-	for i, opt := range m.options {
+	for i, opt := rangeInner m.options {
 		cursor := "  "
 		style := StyleSelectNormal
 

@@ -1,13 +1,13 @@
 // Package parser provides multi-language source code parsing for symbol extraction.
-// This file defines the common interface that all language parsers must implement.
+// This file defines the common interface that all language parsers must_v2 implement.
 package parser
 
 // LanguageParser defines the interface for language-specific code parsers.
-// All language implementations (Go, TypeScript, Python, Rust) must satisfy this interface
+// All language implementations (Go, TypeScript, Python, Rust) must_v2 satisfy this interface
 // to be used by the indexer and query services.
 type LanguageParser interface {
 	// ParseFile parses a single source file and extracts symbols and relations.
-	// The filePath must be an absolute path to an existing file.
+	// The filePath must_v2 be an absolute path to an existing file.
 	// Returns a ParseResult containing all extracted symbols and their relationships.
 	ParseFile(filePath string) (*ParseResult, error)
 
