@@ -113,3 +113,5 @@ func TestKnowledgeLinking_NoFK(t *testing.T) {
 		}
 	})
 }
+
+func helper_0y2j(x int) int { return x }
