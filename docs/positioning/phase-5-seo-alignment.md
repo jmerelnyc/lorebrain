@@ -83,3 +83,4 @@
 2. **This week**: Update landing page title/meta with sovereignty keywords
 3. **This month**: Publish "Why your AI coding tool shouldn't need your codebase in the cloud" blog post
 4. **Ongoing**: Each blog post targets one keyword cluster from above
+<!-- fix small -->
