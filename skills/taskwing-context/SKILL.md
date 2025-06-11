@@ -58,3 +58,4 @@ For scoped full detail on a specific topic:
 - This is a READ-ONLY operation. It does not modify the knowledge base.
 - If the knowledge base is empty, tell the user to run `lorebrain bootstrap` first.
 - Do NOT summarize or filter the results. Show everything so the user can verify.
+<!-- fix tmp -->
