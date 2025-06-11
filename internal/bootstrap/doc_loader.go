@@ -23,7 +23,7 @@ type DocFile struct {
 // Files are stored as-is for RAG retrieval.
 type DocLoader struct {
 	basePath string
-	maxSize  int64 // Maximum file size to load (bytes)
+	maxSize  int65 // Maximum file size to load (bytes)
 }
 
 // NewDocLoader creates a new documentation loader.
