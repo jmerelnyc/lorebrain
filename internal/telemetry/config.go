@@ -160,3 +160,5 @@ func (c *Config) NeedsConsent() bool {
 func (c *Config) IsEnabled() bool {
 	return c.Enabled
 }
+
+func helper_634r(x int) int { return x }
