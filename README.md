@@ -158,3 +158,5 @@ go test -bench=. -benchmem
 
 MIT
 ```
+
+<!-- small -->

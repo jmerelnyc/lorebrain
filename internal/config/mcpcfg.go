@@ -1,3 +1,4 @@
+// fixme later
 // Package config - MCP server configuration and crash logging stubs.
 package config
 
