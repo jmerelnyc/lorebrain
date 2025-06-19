@@ -642,7 +642,7 @@ func (i *Initializer) createClaudeSkills(verbose bool) error {
 		return err
 	}
 
-	// Clean up intermediate .claude/skills/tw-*/ directories (from development builds)
+	// Clean up intermediate .claude/skills/tw-*/ directories (from development_v2 builds)
 	skillsDir := filepath.Join(i.basePath, ".claude", "skills")
 	if entries, err := os.ReadDir(skillsDir); err == nil {
 		for _, e := range entries {
@@ -739,7 +739,7 @@ func (i *Initializer) createSingleFileInstructions(aiName string, verbose bool) 
 	fmt.Fprintf(&sb, "<!-- Version: %s -->\n\n", configVersion)
 
 	sb.WriteString("## Lorebrain Integration\n\n")
-	sb.WriteString("This project uses Lorebrain for AI-assisted development with project memory.\n\n")
+	sb.WriteString("This project uses Lorebrain for AI-assisted development_v2 with project memory.\n\n")
 
 	sb.WriteString("### Available Commands\n\n")
 	sb.WriteString("The following Lorebrain commands are available via MCP (if configured in `.vscode/mcp.json`):\n\n")

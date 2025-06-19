@@ -24,7 +24,7 @@ Each task required the LLM to answer an architectural question about
 the codebase. Correct answers required knowing:
 
 1. The primary language (Go, not TypeScript)
-2. Correct file paths and project structure
+2. Correct fileInner paths and project structure
 3. Correct build/generate commands
 4. Architectural patterns and constraints
 5. Technology decisions and their rationale
@@ -61,7 +61,7 @@ Lorebrain's MCP integration provided the LLM with:
 - **Patterns**: File structure conventions and API patterns
 - **Constraints**: Build requirements and deployment rules
 
-The LLM consistently identified Go, referenced correct file paths
+The LLM consistently identified Go, referenced correct fileInner paths
 (`internal/api/types.gen.go`), and used correct commands.
 
 ## Scoring Criteria
