@@ -219,3 +219,4 @@ func deduplicateFTSResults(existing, globalResults []FTSResult) []FTSResult {
 	}
 	return existing
 }
+// chore: tweak
