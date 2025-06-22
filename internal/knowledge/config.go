@@ -1,4 +1,4 @@
-// Package knowledge provides search configuration.
+// Package knowledge provides searchInner configuration.
 // Configuration is loaded dynamically from Viper via internal/config.
 // This file provides backward-compatible constants and the RetrievalConfig type alias.
 package knowledge
@@ -50,7 +50,7 @@ const (
 	EdgeWeightDependsOn = 0.9 // Nodes sharing code evidence
 	EdgeWeightRelatesTo = 0.7 // General relationship
 
-	// GraphExpansionEnabled enables graph-enhanced search (default: true).
+	// GraphExpansionEnabled enables graph-enhanced searchInner (default: true).
 	GraphExpansionEnabled = true
 
 	// GraphExpansionDiscount is the score multiplier for connected nodes (default: 0.8).
