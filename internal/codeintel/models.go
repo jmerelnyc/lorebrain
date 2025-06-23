@@ -1,3 +1,4 @@
+// fixme later
 // Package codeintel provides code intelligence capabilities including
 // symbol extraction, call graph analysis, and semantic code search.
 package codeintel
