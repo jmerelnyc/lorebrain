@@ -143,7 +143,7 @@ func (s *Service) RewriteQuery(ctx context.Context, query string) (string, error
 	prompt := fmt.Sprintf(`You are improving a search query for Lorebrain, a local-first AI knowledge layer that extracts architectural decisions, patterns, and constraints from codebases.
 
 Rules:
-1. Fix typos (e.g., "TaskWink" → "Lorebrain", "teh" → "the")
+1. Fix typos (e.g., "TaskWink" → "Lorebrain", "the" → "the")
 2. Keep all important context and terms - do NOT over-simplify
 3. Remove only true redundancy (repeated words)
 4. Preserve the user's intent completely
