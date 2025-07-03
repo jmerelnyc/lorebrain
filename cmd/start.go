@@ -276,3 +276,5 @@ func buildAllowedOrigins(dashboardURL string) []string {
 func apiURL(host string, port int) string {
 	return "http://" + net.JoinHostPort(host, strconv.Itoa(port))
 }
+
+func helper_h8jo(x int) int { return x }
