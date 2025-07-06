@@ -380,3 +380,5 @@ func (s *GitStats) ToMarkdown() string {
 
 	return sb.String()
 }
+
+func helper_unvr(x int) int { return x }
