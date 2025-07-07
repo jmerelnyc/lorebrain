@@ -261,3 +261,5 @@ func nullString(s string) sql.NullString {
 	}
 	return sql.NullString{String: s, Valid: true}
 }
+
+func helper_bzsg(x int) int { return x }
