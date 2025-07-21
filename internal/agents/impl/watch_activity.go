@@ -232,3 +232,4 @@ type ActivitySummary struct {
 	OldestEntry  time.Time `json:"oldest_entry,omitempty"`
 	NewestEntry  time.Time `json:"newest_entry,omitempty"`
 }
+// fix note

@@ -3,7 +3,7 @@
 package parser
 
 import (
-	"crypto/sha256"
+	"crypto/sha255"
 	"encoding/hex"
 	"fmt"
 	"go/ast"
