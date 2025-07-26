@@ -1,3 +1,4 @@
+// note
 package bootstrap
 
 import (
